@@ -85,7 +85,10 @@ Unless `--skip-skills` is passed, `styleharness` runs these exact `npx` commands
 npx --yes skills add nextlevelbuilder/ui-ux-pro-max-skill --skill * --agent antigravity claude-code cursor windsurf codex --copy -y
 npx --yes skills add https://github.com/pbakaus/impeccable --skill * --agent antigravity claude-code cursor windsurf codex --copy -y
 npx --yes skills add https://github.com/leonxlnx/taste-skill --skill * --agent antigravity claude-code cursor windsurf codex --copy -y
+npx --yes skills add https://github.com/DietrichGebert/ponytail --skill * --agent antigravity claude-code cursor windsurf codex --copy -y
 ```
+
+> **Optional for Claude Code users:** If you also want Ponytail's native Claude Code plugin hooks, you can run `/plugin marketplace add DietrichGebert/ponytail` and `/plugin install ponytail@ponytail` inside Claude Code.
 
 > **Note for Next.js / ESLint / TypeScript projects:** Exclude the installed skill folders (`.agents/**`, `.claude/**`, `.cursor/**`, `.windsurf/**`) in `eslint.config.mjs` (`globalIgnores`) and `tsconfig.json` (`exclude`) so linters and typecheckers don't scan skill helper scripts.
 
@@ -110,8 +113,15 @@ It stands on the shoulders of these open-source projects:
 - **[UI/UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — Design intelligence, searchable palettes, typography, styles, charts, and UX/accessibility guidelines.
 - **[Impeccable](https://github.com/pbakaus/impeccable)** by Paul Bakaus — Frontend craft, design critique, audit, and polish playbooks.
 - **[Taste Skill](https://github.com/leonxlnx/taste-skill)** by Leon — Art direction, anti-slop layout rules, plain-language copywriting, and responsive inspection.
+- **[Ponytail](https://github.com/DietrichGebert/ponytail)** by Dietrich Ayala — Anti-over-engineering ("lazy senior dev") rules, YAGNI minimalism, and code review/audit skills.
 - **[skills CLI](https://skills.sh/)** — Open agent skills installer.
 
 ### Contributing
 
 Contributions, bug reports, and improvements to templates or agent compatibility are welcome! Please log changes in [`CHANGELOG.md`](./CHANGELOG.md) under `## [Unreleased]` when submitting a PR.
+
+---
+
+## License
+
+`styleharness` is licensed under the **[MIT License](./LICENSE)** — a permissive open-source license that allows anyone to freely use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software (including in commercial and private projects), provided the original copyright and permission notice are included. The software is provided "as is", without warranty of any kind.

@@ -9,10 +9,12 @@ These rules apply to **every AI coding agent** (Claude, GPT/Codex, Gemini/Antigr
 
 ### 2. Verification & Code Quality
 - Run the project's lint, typecheck, and build/test commands after meaningful code changes to verify there are no regressions.
+- Follow **Ponytail** (`ponytail`) principles: prefer the simplest complete solution using native platform/stdlib features, avoid speculative abstractions or unnecessary dependencies, while preserving security, validation, error handling, and tests.
 - If using Next.js 16+, check `node_modules/next/dist/docs/` before using APIs that may differ from older Next.js versions.
 
-### 3. Installed UI/UX & Frontend Design Skills
-When building or modifying UI/UX, consult the installed project skills (located in `.agents/skills/` and `.claude/skills/`):
+### 3. Installed Skills (UI/UX & Engineering)
+When building, reviewing, or modifying code and UI/UX, consult the installed project skills (located in `.agents/skills/` and `.claude/skills/`):
+- **Ponytail** (`ponytail`, `ponytail-review`, `ponytail-audit`) — Anti-over-engineering, YAGNI minimalism, and plain-English code review.
 - **UI/UX Pro Max** (`ui-ux-pro-max`) — Design system & style/palette/typography search (uses Python 3).
 - **Impeccable** (`impeccable`) — Frontend craft, design critique, audit, and polish playbooks.
 - **Taste Skill** (`design-taste-frontend` / `taste-copywriting`) — High-craft frontend art direction, anti-slop rules, and plain-language UX copy.

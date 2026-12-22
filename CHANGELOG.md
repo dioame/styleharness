@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Added [Ponytail](https://github.com/DietrichGebert/ponytail) (`ponytail`, `ponytail-review`, `ponytail-audit`, etc.) to upstream skills installed by `bin/styleharness.mjs`.
+- Updated `templates/AGENTS.md`, `templates/CLAUDE.md`, `templates/docs/README.md`, and `README.md` with Ponytail anti-over-engineering guidance and attribution.
+- Added an explicit MIT License description section to `README.md`.
+
 ## [0.1.0] - 2026-12-22
 
 ### Added

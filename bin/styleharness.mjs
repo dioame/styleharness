@@ -30,6 +30,10 @@ const UPSTREAM_SKILLS = [
     name: "Taste Skill",
     source: "https://github.com/leonxlnx/taste-skill",
   },
+  {
+    name: "Ponytail",
+    source: "https://github.com/DietrichGebert/ponytail",
+  },
 ];
 
 const TARGET_AGENTS = [
@@ -79,6 +83,7 @@ Upstream open-source skills fetched live (unless --skip-skills):
   - nextlevelbuilder/ui-ux-pro-max-skill
   - https://github.com/pbakaus/impeccable
   - https://github.com/leonxlnx/taste-skill
+  - https://github.com/DietrichGebert/ponytail
 `);
 }
 
@@ -127,7 +132,7 @@ function installTemplateFile(cwd, relPath) {
 }
 
 function installUpstreamSkills(cwd) {
-  console.log("\nInstalling upstream open-source UI/UX skills...");
+  console.log("\nInstalling upstream open-source skills...");
 
   for (const skill of UPSTREAM_SKILLS) {
     const npxArgs = [
