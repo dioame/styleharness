@@ -1,0 +1,32 @@
+{
+  "name": "styleharness",
+  "version": "0.1.0",
+  "description": "Open-source cross-agent project harness: universal AI coding rules (AGENTS.md, CLAUDE.md, GEMINI.md, Cursor, Copilot), docs, CHANGELOG.md, and live UI/UX skills.",
+  "type": "module",
+  "bin": {
+    "styleharness": "./bin/styleharness.mjs"
+  },
+  "files": [
+    "bin/",
+    "templates/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-agents",
+    "agents-md",
+    "claude-code",
+    "gemini",
+    "cursor",
+    "copilot",
+    "ui-ux",
+    "skills",
+    "changelog",
+    "open-source"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
